@@ -1,0 +1,21 @@
+ul{
+    list-style: none;
+    display: flex;
+    gap: 20px;
+    padding:20px;
+    margin: 0;
+    background-color: lightblue;
+    text-align: center;
+    justify-content: center;
+    border: 2px solid light;
+  border-radius: 10px;
+}
+h1{
+    text-align: center;
+    color: darkblue;
+    background-color: lightblue;
+    padding:2%;
+    width: 100%;
+    font-size: large;
+    float: left;
+}
